@@ -238,6 +238,7 @@ Happy Coding! 🚀
 | ------- |
 | [0010-regular-expression-matching](https://github.com/Nishan631/Data-Structures-and-Algorithms-Leetcode/tree/master/0010-regular-expression-matching) |
 | [0020-valid-parentheses](https://github.com/Nishan631/Data-Structures-and-Algorithms-Leetcode/tree/master/0020-valid-parentheses) |
+| [0038-count-and-say](https://github.com/Nishan631/Data-Structures-and-Algorithms-Leetcode/tree/master/0038-count-and-say) |
 | [0044-wildcard-matching](https://github.com/Nishan631/Data-Structures-and-Algorithms-Leetcode/tree/master/0044-wildcard-matching) |
 | [0072-edit-distance](https://github.com/Nishan631/Data-Structures-and-Algorithms-Leetcode/tree/master/0072-edit-distance) |
 | [0127-word-ladder](https://github.com/Nishan631/Data-Structures-and-Algorithms-Leetcode/tree/master/0127-word-ladder) |
