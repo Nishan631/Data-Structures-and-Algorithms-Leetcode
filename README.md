@@ -218,6 +218,7 @@ Happy Coding! 🚀
 | [0344-reverse-string](https://github.com/Nishan631/Data-Structures-and-Algorithms-Leetcode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Nishan631/Data-Structures-and-Algorithms-Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0541-reverse-string-ii](https://github.com/Nishan631/Data-Structures-and-Algorithms-Leetcode/tree/master/0541-reverse-string-ii) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Nishan631/Data-Structures-and-Algorithms-Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
 |  |
 | ------- |
@@ -243,6 +244,7 @@ Happy Coding! 🚀
 | [0344-reverse-string](https://github.com/Nishan631/Data-Structures-and-Algorithms-Leetcode/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Nishan631/Data-Structures-and-Algorithms-Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0541-reverse-string-ii](https://github.com/Nishan631/Data-Structures-and-Algorithms-Leetcode/tree/master/0541-reverse-string-ii) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Nishan631/Data-Structures-and-Algorithms-Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
 |  |
 | ------- |
